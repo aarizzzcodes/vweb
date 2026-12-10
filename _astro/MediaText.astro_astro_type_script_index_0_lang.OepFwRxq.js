@@ -1,0 +1,1 @@
+import{t as e}from"preload-helper.DygEbaNj.js";var t=document.querySelectorAll(`[data-halftone]`);t.length&&e(()=>import(`./halftone-portrait.Cw7MEBFA.js`).then(e=>t.forEach(t=>e.createHalftonePortrait(t))),[]);

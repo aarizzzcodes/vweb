@@ -1,0 +1,1 @@
+import{t as e}from"hover-image.D1KfCaJp.js";matchMedia(`(hover: hover) and (pointer: fine)`).matches&&!document.documentElement.classList.contains(`motion-off`)&&document.querySelectorAll(`.feed-rows`).forEach(t=>{e({host:document.querySelector(`.glass`)||document.body,list:t,items:[...t.querySelectorAll(`.hs-post`)],className:`hover-img`})});

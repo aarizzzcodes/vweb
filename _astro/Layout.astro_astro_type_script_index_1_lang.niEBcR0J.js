@@ -1,0 +1,1 @@
+import{t as e}from"preload-helper.DygEbaNj.js";if(`modelContext`in navigator){let t=()=>e(()=>import(`./webmcp.DV0wSXpi.js`),[]);`requestIdleCallback`in window?requestIdleCallback(t,{timeout:2e3}):setTimeout(t,1200)}

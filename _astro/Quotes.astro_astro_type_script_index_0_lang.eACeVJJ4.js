@@ -1,0 +1,1 @@
+import{t as e}from"preload-helper.DygEbaNj.js";var t=document.querySelectorAll(`[data-quote-track]`);t.length&&e(()=>import(`./quote-track.DJO0KBEO.js`).then(e=>t.forEach(t=>e.createQuoteTrack(t))),[]);

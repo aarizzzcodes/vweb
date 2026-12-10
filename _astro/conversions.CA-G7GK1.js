@@ -1,0 +1,1 @@
+function e(e,t={}){try{return typeof window>`u`||typeof window.oaiq!=`function`?!1:(window.oaiq(`measure`,e,{type:`customer_action`,...t}),!0)}catch{return!1}}export{e as measure};
