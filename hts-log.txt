@@ -1,0 +1,20 @@
+HTTrack3.52-0 launched on Thu, 10 Dec 2026 23:27:05 at https://www.thelonelypixel.co.uk/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://www.thelonelypixel.co.uk/ -O1 "C:\My Web Sites\web" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:39:40	Warning: 	incomplete transfer (expected 2089024 bytes, got 1552384): file not cached, will be retried on the next update (use -%B to cache anyway): https://www.thelonelypixel.co.uk/_astro/stacked-2.Sj5U8q_b_Z1BmW9c.png
+23:39:58	Warning: 	incomplete transfer (expected 1741262 bytes, got 1667072): file not cached, will be retried on the next update (use -%B to cache anyway): https://www.thelonelypixel.co.uk/_astro/stacked-3.C4vVcz5I_ZW55SN.png
+23:42:08	Error: 	"Not Found" (404) at link https://www.thelonelypixel.co.uk/cdn-cgi/l/email-protection (from https://www.thelonelypixel.co.uk/)
+23:42:11	Warning: 	Moved Permanently for https://www.thelonelypixel.co.uk/work/
+23:42:11	Warning: 	File has moved from https://www.thelonelypixel.co.uk/work/ to /?work
+23:42:59	Info: 	Retry after error -4 (Incorrect length (1552384 Bytes, 2089024 expected)) at link https://www.thelonelypixel.co.uk/_astro/stacked-2.Sj5U8q_b_Z1BmW9c.png (from https://www.thelonelypixel.co.uk/about/)
+23:42:59	Info: 	Retry after error -4 (Incorrect length (1667072 Bytes, 1741262 expected)) at link https://www.thelonelypixel.co.uk/_astro/stacked-3.C4vVcz5I_ZW55SN.png (from https://www.thelonelypixel.co.uk/about/)
+23:43:08	Error: 	"Not Found" (404) at link https://www.thelonelypixel.co.uk/_astro/_astro/hero-decode.BLeg-EPs.js (from https://www.thelonelypixel.co.uk/_astro/animations.3g-HkXH7.js)
+
+HTTrack Website Copier/3.52-0 mirror complete in 16 minutes 3 seconds : 714 links scanned, 708 files written (60338732 bytes overall) [52364740 bytes received at 54376 bytes/sec], 12644545 bytes transferred using HTTP compression in 151 files, ratio 24%, 16.2 requests per connection
+(2 errors, 4 warnings, 2 messages)
+(Some links above the start directory were not mirrored. Pass -B (--can-go-up-and-down) to mirror them.)
